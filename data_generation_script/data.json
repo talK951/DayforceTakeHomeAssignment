@@ -1,0 +1,6651 @@
+[
+  {
+    "id": 0,
+    "created_at": "2026-07-24T17:55:47.475991+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 1,
+    "created_at": "2026-07-24T17:55:47.476046+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 2,
+    "created_at": "2026-07-24T17:55:47.476064+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation",
+      "data-loss",
+      "database"
+    ]
+  },
+  {
+    "id": 3,
+    "created_at": "2026-07-24T17:55:47.476076+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "deployment",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 4,
+    "created_at": "2026-07-24T17:55:47.476085+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 5,
+    "created_at": "2026-07-24T17:55:47.476093+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 6,
+    "created_at": "2026-07-24T17:55:47.476101+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 7,
+    "created_at": "2026-07-24T17:55:47.476108+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "payroll-api",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 8,
+    "created_at": "2026-07-24T17:55:47.476116+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "needs-followup",
+      "data-loss",
+      "login-service"
+    ]
+  },
+  {
+    "id": 9,
+    "created_at": "2026-07-24T17:55:47.476125+00:00",
+    "environment": "stage",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 10,
+    "created_at": "2026-07-24T17:55:47.476133+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage",
+      "login-service"
+    ]
+  },
+  {
+    "id": 11,
+    "created_at": "2026-07-24T17:55:47.476141+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 12,
+    "created_at": "2026-07-24T17:55:47.476149+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "memory-leak",
+      "needs-followup",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 13,
+    "created_at": "2026-07-24T17:55:47.476157+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "outage",
+      "deployment"
+    ]
+  },
+  {
+    "id": 14,
+    "created_at": "2026-07-24T17:55:47.476165+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 15,
+    "created_at": "2026-07-24T17:55:47.476173+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 16,
+    "created_at": "2026-07-24T17:55:47.476181+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "id": 17,
+    "created_at": "2026-07-24T17:55:47.476189+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 18,
+    "created_at": "2026-07-24T17:55:47.476196+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "payroll-api",
+      "team-payments",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 19,
+    "created_at": "2026-07-24T17:55:47.476211+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 20,
+    "created_at": "2026-07-24T17:55:47.476220+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 21,
+    "created_at": "2026-07-24T17:55:47.476227+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 22,
+    "created_at": "2026-07-24T17:55:47.476234+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 23,
+    "created_at": "2026-07-24T17:55:47.476242+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 24,
+    "created_at": "2026-07-24T17:55:47.476248+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 25,
+    "created_at": "2026-07-24T17:55:47.476256+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 26,
+    "created_at": "2026-07-24T17:55:47.476263+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 27,
+    "created_at": "2026-07-24T17:55:47.476270+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 28,
+    "created_at": "2026-07-24T17:55:47.476278+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "network",
+      "auth",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 29,
+    "created_at": "2026-07-24T17:55:47.476285+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "third-party-outage",
+      "payroll-api",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 30,
+    "created_at": "2026-07-24T17:55:47.476294+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "customer-reported",
+      "oncall-escalation",
+      "auth"
+    ]
+  },
+  {
+    "id": 31,
+    "created_at": "2026-07-24T17:55:47.476302+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 32,
+    "created_at": "2026-07-24T17:55:47.476309+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 33,
+    "created_at": "2026-07-24T17:55:47.476316+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 34,
+    "created_at": "2026-07-24T17:55:47.476323+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 35,
+    "created_at": "2026-07-24T17:55:47.476330+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage",
+      "security"
+    ]
+  },
+  {
+    "id": 36,
+    "created_at": "2026-07-24T17:55:47.476338+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported",
+      "database"
+    ]
+  },
+  {
+    "id": 37,
+    "created_at": "2026-07-24T17:55:47.476346+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 38,
+    "created_at": "2026-07-24T17:55:47.476354+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss",
+      "network",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 39,
+    "created_at": "2026-07-24T17:55:47.476362+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 40,
+    "created_at": "2026-07-24T17:55:47.476372+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 41,
+    "created_at": "2026-07-24T17:55:47.476381+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "security",
+      "network"
+    ]
+  },
+  {
+    "id": 42,
+    "created_at": "2026-07-24T17:55:47.476389+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "third-party-outage",
+      "login-service",
+      "auth"
+    ]
+  },
+  {
+    "id": 43,
+    "created_at": "2026-07-24T17:55:47.476399+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 44,
+    "created_at": "2026-07-24T17:55:47.476407+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 45,
+    "created_at": "2026-07-24T17:55:47.476414+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "outage",
+      "data-loss",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 46,
+    "created_at": "2026-07-24T17:55:47.476422+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 47,
+    "created_at": "2026-07-24T17:55:47.476430+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security",
+      "outage",
+      "flaky"
+    ]
+  },
+  {
+    "id": 48,
+    "created_at": "2026-07-24T17:55:47.476438+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 49,
+    "created_at": "2026-07-24T17:55:47.476445+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 50,
+    "created_at": "2026-07-24T17:55:47.476454+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 51,
+    "created_at": "2026-07-24T17:55:47.476461+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "team-payments",
+      "database",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 52,
+    "created_at": "2026-07-24T17:55:47.476469+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "duplicate",
+      "oncall-escalation",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 53,
+    "created_at": "2026-07-24T17:55:47.476477+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "memory-leak",
+      "login-service"
+    ]
+  },
+  {
+    "id": 54,
+    "created_at": "2026-07-24T17:55:47.476485+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 55,
+    "created_at": "2026-07-24T17:55:47.476492+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "login-service",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 56,
+    "created_at": "2026-07-24T17:55:47.476500+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "network",
+      "team-payments",
+      "login-service"
+    ]
+  },
+  {
+    "id": 57,
+    "created_at": "2026-07-24T17:55:47.476509+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "duplicate",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 58,
+    "created_at": "2026-07-24T17:55:47.476518+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "login-service",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 59,
+    "created_at": "2026-07-24T17:55:47.476527+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 60,
+    "created_at": "2026-07-24T17:55:47.476535+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage",
+      "payroll-api",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 61,
+    "created_at": "2026-07-24T17:55:47.476543+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 62,
+    "created_at": "2026-07-24T17:55:47.476551+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "postmortem-required",
+      "database",
+      "security"
+    ]
+  },
+  {
+    "id": 63,
+    "created_at": "2026-07-24T17:55:47.476560+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 64,
+    "created_at": "2026-07-24T17:55:47.476568+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "auth"
+    ]
+  },
+  {
+    "id": 65,
+    "created_at": "2026-07-24T17:55:47.476577+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 66,
+    "created_at": "2026-07-24T17:55:47.476584+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "needs-followup",
+      "outage"
+    ]
+  },
+  {
+    "id": 67,
+    "created_at": "2026-07-24T17:55:47.476591+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss",
+      "memory-leak",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 68,
+    "created_at": "2026-07-24T17:55:47.476599+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 69,
+    "created_at": "2026-07-24T17:55:47.476606+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 70,
+    "created_at": "2026-07-24T17:55:47.476617+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 71,
+    "created_at": "2026-07-24T17:55:47.476625+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "needs-followup",
+      "payroll-api",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 72,
+    "created_at": "2026-07-24T17:55:47.476634+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 73,
+    "created_at": "2026-07-24T17:55:47.476641+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "flaky"
+    ]
+  },
+  {
+    "id": 74,
+    "created_at": "2026-07-24T17:55:47.476649+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "customer-reported",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 75,
+    "created_at": "2026-07-24T17:55:47.476657+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 76,
+    "created_at": "2026-07-24T17:55:47.476665+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "outage",
+      "database",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 77,
+    "created_at": "2026-07-24T17:55:47.476674+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 78,
+    "created_at": "2026-07-24T17:55:47.476682+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "login-service",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 79,
+    "created_at": "2026-07-24T17:55:47.476691+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "login-service",
+      "performance-degradation",
+      "security"
+    ]
+  },
+  {
+    "id": 80,
+    "created_at": "2026-07-24T17:55:47.476700+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "duplicate",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 81,
+    "created_at": "2026-07-24T17:55:47.476707+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 82,
+    "created_at": "2026-07-24T17:55:47.476714+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 83,
+    "created_at": "2026-07-24T17:55:47.476834+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 84,
+    "created_at": "2026-07-24T17:55:47.476855+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 85,
+    "created_at": "2026-07-24T17:55:47.476869+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 86,
+    "created_at": "2026-07-24T17:55:47.476878+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 87,
+    "created_at": "2026-07-24T17:55:47.476886+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 88,
+    "created_at": "2026-07-24T17:55:47.476894+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "performance-degradation",
+      "flaky",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 89,
+    "created_at": "2026-07-24T17:55:47.476903+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 90,
+    "created_at": "2026-07-24T17:55:47.476911+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 91,
+    "created_at": "2026-07-24T17:55:47.476917+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "performance-degradation",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 92,
+    "created_at": "2026-07-24T17:55:47.476925+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 93,
+    "created_at": "2026-07-24T17:55:47.476934+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 94,
+    "created_at": "2026-07-24T17:55:47.476942+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 95,
+    "created_at": "2026-07-24T17:55:47.476950+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "data-loss",
+      "database"
+    ]
+  },
+  {
+    "id": 96,
+    "created_at": "2026-07-24T17:55:47.476958+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 97,
+    "created_at": "2026-07-24T17:55:47.476966+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 98,
+    "created_at": "2026-07-24T17:55:47.476976+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 99,
+    "created_at": "2026-07-24T17:55:47.476984+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "memory-leak",
+      "outage",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 100,
+    "created_at": "2026-07-24T17:55:47.476992+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "flaky",
+      "network",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 101,
+    "created_at": "2026-07-24T17:55:47.477000+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "team-payments",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 102,
+    "created_at": "2026-07-24T17:55:47.477007+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "id": 103,
+    "created_at": "2026-07-24T17:55:47.477015+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 104,
+    "created_at": "2026-07-24T17:55:47.477022+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "flaky",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 105,
+    "created_at": "2026-07-24T17:55:47.477030+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 106,
+    "created_at": "2026-07-24T17:55:47.477037+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 107,
+    "created_at": "2026-07-24T17:55:47.477047+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security",
+      "outage",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 108,
+    "created_at": "2026-07-24T17:55:47.477056+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "flaky"
+    ]
+  },
+  {
+    "id": 109,
+    "created_at": "2026-07-24T17:55:47.477064+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "network",
+      "third-party-outage",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 110,
+    "created_at": "2026-07-24T17:55:47.477073+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 111,
+    "created_at": "2026-07-24T17:55:47.477080+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "needs-followup",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 112,
+    "created_at": "2026-07-24T17:55:47.477088+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 113,
+    "created_at": "2026-07-24T17:55:47.477096+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 114,
+    "created_at": "2026-07-24T17:55:47.477103+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 115,
+    "created_at": "2026-07-24T17:55:47.477111+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation",
+      "auth",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 116,
+    "created_at": "2026-07-24T17:55:47.477118+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 117,
+    "created_at": "2026-07-24T17:55:47.477125+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "auth"
+    ]
+  },
+  {
+    "id": 118,
+    "created_at": "2026-07-24T17:55:47.477135+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "duplicate",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 119,
+    "created_at": "2026-07-24T17:55:47.477144+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "oncall-escalation",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 120,
+    "created_at": "2026-07-24T17:55:47.477152+00:00",
+    "environment": "stage",
+    "service": "service1",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 121,
+    "created_at": "2026-07-24T17:55:47.477162+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 122,
+    "created_at": "2026-07-24T17:55:47.477170+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "third-party-outage",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 123,
+    "created_at": "2026-07-24T17:55:47.477179+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "customer-reported",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 124,
+    "created_at": "2026-07-24T17:55:47.477187+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 125,
+    "created_at": "2026-07-24T17:55:47.477195+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "memory-leak",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 126,
+    "created_at": "2026-07-24T17:55:47.477203+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "security",
+      "deployment",
+      "login-service"
+    ]
+  },
+  {
+    "id": 127,
+    "created_at": "2026-07-24T17:55:47.477212+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "performance-degradation",
+      "flaky",
+      "deployment"
+    ]
+  },
+  {
+    "id": 128,
+    "created_at": "2026-07-24T17:55:47.477224+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 129,
+    "created_at": "2026-07-24T17:55:47.477232+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "oncall-escalation",
+      "third-party-outage",
+      "flaky"
+    ]
+  },
+  {
+    "id": 130,
+    "created_at": "2026-07-24T17:55:47.477241+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 131,
+    "created_at": "2026-07-24T17:55:47.477249+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "network",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 132,
+    "created_at": "2026-07-24T17:55:47.477256+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 133,
+    "created_at": "2026-07-24T17:55:47.477264+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 134,
+    "created_at": "2026-07-24T17:55:47.477271+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 135,
+    "created_at": "2026-07-24T17:55:47.477278+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 136,
+    "created_at": "2026-07-24T17:55:47.477285+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "auth"
+    ]
+  },
+  {
+    "id": 137,
+    "created_at": "2026-07-24T17:55:47.477294+00:00",
+    "environment": "stage",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 138,
+    "created_at": "2026-07-24T17:55:47.477301+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "customer-reported",
+      "login-service",
+      "network"
+    ]
+  },
+  {
+    "id": 139,
+    "created_at": "2026-07-24T17:55:47.477309+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "deployment",
+      "postmortem-required",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 140,
+    "created_at": "2026-07-24T17:55:47.477318+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 141,
+    "created_at": "2026-07-24T17:55:47.477325+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment",
+      "oncall-escalation",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 142,
+    "created_at": "2026-07-24T17:55:47.477335+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "flaky",
+      "deployment",
+      "outage"
+    ]
+  },
+  {
+    "id": 143,
+    "created_at": "2026-07-24T17:55:47.477342+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 144,
+    "created_at": "2026-07-24T17:55:47.477349+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 145,
+    "created_at": "2026-07-24T17:55:47.477356+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "network",
+      "performance-degradation",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 146,
+    "created_at": "2026-07-24T17:55:47.477365+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 147,
+    "created_at": "2026-07-24T17:55:47.477372+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "flaky"
+    ]
+  },
+  {
+    "id": 148,
+    "created_at": "2026-07-24T17:55:47.477384+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "outage",
+      "security"
+    ]
+  },
+  {
+    "id": 149,
+    "created_at": "2026-07-24T17:55:47.477399+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "id": 150,
+    "created_at": "2026-07-24T17:55:47.477414+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "auth",
+      "security"
+    ]
+  },
+  {
+    "id": 151,
+    "created_at": "2026-07-24T17:55:47.477426+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 152,
+    "created_at": "2026-07-24T17:55:47.477437+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "flaky",
+      "data-loss",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 153,
+    "created_at": "2026-07-24T17:55:47.477445+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "customer-reported",
+      "performance-degradation",
+      "network"
+    ]
+  },
+  {
+    "id": 154,
+    "created_at": "2026-07-24T17:55:47.477453+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 155,
+    "created_at": "2026-07-24T17:55:47.477460+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "auth",
+      "third-party-outage",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 156,
+    "created_at": "2026-07-24T17:55:47.477467+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "database",
+      "duplicate",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 157,
+    "created_at": "2026-07-24T17:55:47.477478+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "deployment",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 158,
+    "created_at": "2026-07-24T17:55:47.477486+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 159,
+    "created_at": "2026-07-24T17:55:47.477493+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 160,
+    "created_at": "2026-07-24T17:55:47.477500+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 161,
+    "created_at": "2026-07-24T17:55:47.477506+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 162,
+    "created_at": "2026-07-24T17:55:47.477514+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 163,
+    "created_at": "2026-07-24T17:55:47.477521+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "outage",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 164,
+    "created_at": "2026-07-24T17:55:47.477529+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 165,
+    "created_at": "2026-07-24T17:55:47.477536+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 166,
+    "created_at": "2026-07-24T17:55:47.477542+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "duplicate",
+      "team-payments",
+      "network"
+    ]
+  },
+  {
+    "id": 167,
+    "created_at": "2026-07-24T17:55:47.477552+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "id": 168,
+    "created_at": "2026-07-24T17:55:47.477559+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 169,
+    "created_at": "2026-07-24T17:55:47.477566+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 170,
+    "created_at": "2026-07-24T17:55:47.477573+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 171,
+    "created_at": "2026-07-24T17:55:47.477582+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "data-loss",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 172,
+    "created_at": "2026-07-24T17:55:47.477591+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 173,
+    "created_at": "2026-07-24T17:55:47.477602+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 174,
+    "created_at": "2026-07-24T17:55:47.477610+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 175,
+    "created_at": "2026-07-24T17:55:47.477617+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 176,
+    "created_at": "2026-07-24T17:55:47.477626+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage",
+      "auth",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 177,
+    "created_at": "2026-07-24T17:55:47.477635+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "performance-degradation",
+      "duplicate",
+      "login-service"
+    ]
+  },
+  {
+    "id": 178,
+    "created_at": "2026-07-24T17:55:47.477644+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "duplicate",
+      "performance-degradation",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 179,
+    "created_at": "2026-07-24T17:55:47.477652+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 180,
+    "created_at": "2026-07-24T17:55:47.477659+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 181,
+    "created_at": "2026-07-24T17:55:47.477667+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 182,
+    "created_at": "2026-07-24T17:55:47.477673+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "customer-reported",
+      "security",
+      "login-service"
+    ]
+  },
+  {
+    "id": 183,
+    "created_at": "2026-07-24T17:55:47.477681+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 184,
+    "created_at": "2026-07-24T17:55:47.477688+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 185,
+    "created_at": "2026-07-24T17:55:47.477696+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 186,
+    "created_at": "2026-07-24T17:55:47.477703+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 187,
+    "created_at": "2026-07-24T17:55:47.477710+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 188,
+    "created_at": "2026-07-24T17:55:47.477717+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "login-service",
+      "flaky"
+    ]
+  },
+  {
+    "id": 189,
+    "created_at": "2026-07-24T17:55:47.477729+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 190,
+    "created_at": "2026-07-24T17:55:47.477743+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 191,
+    "created_at": "2026-07-24T17:55:47.477750+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "third-party-outage",
+      "network"
+    ]
+  },
+  {
+    "id": 192,
+    "created_at": "2026-07-24T17:55:47.477758+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 193,
+    "created_at": "2026-07-24T17:55:47.477766+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "id": 194,
+    "created_at": "2026-07-24T17:55:47.477776+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 195,
+    "created_at": "2026-07-24T17:55:47.477783+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 196,
+    "created_at": "2026-07-24T17:55:47.477792+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 197,
+    "created_at": "2026-07-24T17:55:47.477800+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "auth",
+      "team-payments",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 198,
+    "created_at": "2026-07-24T17:55:47.477808+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "flaky",
+      "auth",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 199,
+    "created_at": "2026-07-24T17:55:47.477816+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "network",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 200,
+    "created_at": "2026-07-24T17:55:47.477824+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "network",
+      "third-party-outage",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 201,
+    "created_at": "2026-07-24T17:55:47.477833+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 202,
+    "created_at": "2026-07-24T17:55:47.477841+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "needs-followup",
+      "outage"
+    ]
+  },
+  {
+    "id": 203,
+    "created_at": "2026-07-24T17:55:47.477848+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "deployment",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 204,
+    "created_at": "2026-07-24T17:55:47.477856+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 205,
+    "created_at": "2026-07-24T17:55:47.477863+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "security",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 206,
+    "created_at": "2026-07-24T17:55:47.477872+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 207,
+    "created_at": "2026-07-24T17:55:47.477879+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "duplicate",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 208,
+    "created_at": "2026-07-24T17:55:47.477888+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported",
+      "flaky",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 209,
+    "created_at": "2026-07-24T17:55:47.477896+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "third-party-outage",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 210,
+    "created_at": "2026-07-24T17:55:47.477905+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 211,
+    "created_at": "2026-07-24T17:55:47.477912+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "memory-leak",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 212,
+    "created_at": "2026-07-24T17:55:47.477920+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 213,
+    "created_at": "2026-07-24T17:55:47.477927+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation",
+      "network"
+    ]
+  },
+  {
+    "id": 214,
+    "created_at": "2026-07-24T17:55:47.477935+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "database",
+      "postmortem-required",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 215,
+    "created_at": "2026-07-24T17:55:47.477947+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 216,
+    "created_at": "2026-07-24T17:55:47.477955+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 217,
+    "created_at": "2026-07-24T17:55:47.477961+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "customer-reported",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 218,
+    "created_at": "2026-07-24T17:55:47.477969+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "login-service",
+      "third-party-outage",
+      "deployment"
+    ]
+  },
+  {
+    "id": 219,
+    "created_at": "2026-07-24T17:55:47.477977+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 220,
+    "created_at": "2026-07-24T17:55:47.477984+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "performance-degradation",
+      "postmortem-required",
+      "database"
+    ]
+  },
+  {
+    "id": 221,
+    "created_at": "2026-07-24T17:55:47.477992+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "network",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 222,
+    "created_at": "2026-07-24T17:55:47.478000+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 223,
+    "created_at": "2026-07-24T17:55:47.478009+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 224,
+    "created_at": "2026-07-24T17:55:47.478016+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 225,
+    "created_at": "2026-07-24T17:55:47.478022+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 226,
+    "created_at": "2026-07-24T17:55:47.478029+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "third-party-outage",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 227,
+    "created_at": "2026-07-24T17:55:47.478037+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "postmortem-required",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 228,
+    "created_at": "2026-07-24T17:55:47.478044+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 229,
+    "created_at": "2026-07-24T17:55:47.478051+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation",
+      "performance-degradation",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 230,
+    "created_at": "2026-07-24T17:55:47.478059+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 231,
+    "created_at": "2026-07-24T17:55:47.478071+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 232,
+    "created_at": "2026-07-24T17:55:47.478079+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "id": 233,
+    "created_at": "2026-07-24T17:55:47.478087+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "customer-reported",
+      "postmortem-required",
+      "network"
+    ]
+  },
+  {
+    "id": 234,
+    "created_at": "2026-07-24T17:55:47.478096+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "outage",
+      "auth",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 235,
+    "created_at": "2026-07-24T17:55:47.478106+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 236,
+    "created_at": "2026-07-24T17:55:47.478114+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 237,
+    "created_at": "2026-07-24T17:55:47.478124+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 238,
+    "created_at": "2026-07-24T17:55:47.478131+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "memory-leak",
+      "security"
+    ]
+  },
+  {
+    "id": 239,
+    "created_at": "2026-07-24T17:55:47.478139+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "team-payments",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 240,
+    "created_at": "2026-07-24T17:55:47.478147+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 241,
+    "created_at": "2026-07-24T17:55:47.478154+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "id": 242,
+    "created_at": "2026-07-24T17:55:47.478161+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "performance-degradation",
+      "network"
+    ]
+  },
+  {
+    "id": 243,
+    "created_at": "2026-07-24T17:55:47.478170+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "network",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 244,
+    "created_at": "2026-07-24T17:55:47.478179+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 245,
+    "created_at": "2026-07-24T17:55:47.478186+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 246,
+    "created_at": "2026-07-24T17:55:47.478194+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "data-loss",
+      "auth",
+      "database"
+    ]
+  },
+  {
+    "id": 247,
+    "created_at": "2026-07-24T17:55:47.478202+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "customer-reported",
+      "outage",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 248,
+    "created_at": "2026-07-24T17:55:47.478211+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "id": 249,
+    "created_at": "2026-07-24T17:55:47.478218+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "oncall-escalation",
+      "database"
+    ]
+  },
+  {
+    "id": 250,
+    "created_at": "2026-07-24T17:55:47.478226+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "auth",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 251,
+    "created_at": "2026-07-24T17:55:47.478234+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 252,
+    "created_at": "2026-07-24T17:55:47.478242+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "payroll-api",
+      "login-service"
+    ]
+  },
+  {
+    "id": 253,
+    "created_at": "2026-07-24T17:55:47.478250+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 254,
+    "created_at": "2026-07-24T17:55:47.478260+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 255,
+    "created_at": "2026-07-24T17:55:47.478267+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "duplicate",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 256,
+    "created_at": "2026-07-24T17:55:47.478275+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 257,
+    "created_at": "2026-07-24T17:55:47.478282+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 258,
+    "created_at": "2026-07-24T17:55:47.478289+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "performance-degradation",
+      "flaky"
+    ]
+  },
+  {
+    "id": 259,
+    "created_at": "2026-07-24T17:55:47.478300+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "memory-leak",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 260,
+    "created_at": "2026-07-24T17:55:47.478309+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 261,
+    "created_at": "2026-07-24T17:55:47.478316+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "login-service",
+      "oncall-escalation",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 262,
+    "created_at": "2026-07-24T17:55:47.478324+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "database",
+      "login-service",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 263,
+    "created_at": "2026-07-24T17:55:47.478333+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "id": 264,
+    "created_at": "2026-07-24T17:55:47.478341+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 265,
+    "created_at": "2026-07-24T17:55:47.478348+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 266,
+    "created_at": "2026-07-24T17:55:47.478356+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 267,
+    "created_at": "2026-07-24T17:55:47.478362+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "flaky",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 268,
+    "created_at": "2026-07-24T17:55:47.478371+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 269,
+    "created_at": "2026-07-24T17:55:47.478379+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "customer-reported",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 270,
+    "created_at": "2026-07-24T17:55:47.478387+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "security",
+      "memory-leak",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 271,
+    "created_at": "2026-07-24T17:55:47.478395+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 272,
+    "created_at": "2026-07-24T17:55:47.478402+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "database",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 273,
+    "created_at": "2026-07-24T17:55:47.478410+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "login-service",
+      "team-payments",
+      "outage"
+    ]
+  },
+  {
+    "id": 274,
+    "created_at": "2026-07-24T17:55:47.478423+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "security",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 275,
+    "created_at": "2026-07-24T17:55:47.478430+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "outage",
+      "flaky"
+    ]
+  },
+  {
+    "id": 276,
+    "created_at": "2026-07-24T17:55:47.478438+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "performance-degradation",
+      "third-party-outage",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 277,
+    "created_at": "2026-07-24T17:55:47.478446+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "data-loss",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 278,
+    "created_at": "2026-07-24T17:55:47.478454+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "team-payments",
+      "network"
+    ]
+  },
+  {
+    "id": 279,
+    "created_at": "2026-07-24T17:55:47.478463+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 280,
+    "created_at": "2026-07-24T17:55:47.478472+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 281,
+    "created_at": "2026-07-24T17:55:47.478479+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "oncall-escalation",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 282,
+    "created_at": "2026-07-24T17:55:47.478488+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 283,
+    "created_at": "2026-07-24T17:55:47.478496+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 284,
+    "created_at": "2026-07-24T17:55:47.478503+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "login-service"
+    ]
+  },
+  {
+    "id": 285,
+    "created_at": "2026-07-24T17:55:47.478523+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "postmortem-required",
+      "network"
+    ]
+  },
+  {
+    "id": 286,
+    "created_at": "2026-07-24T17:55:47.478533+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 287,
+    "created_at": "2026-07-24T17:55:47.478540+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 288,
+    "created_at": "2026-07-24T17:55:47.478547+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 289,
+    "created_at": "2026-07-24T17:55:47.478555+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 290,
+    "created_at": "2026-07-24T17:55:47.478562+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "deployment"
+    ]
+  },
+  {
+    "id": 291,
+    "created_at": "2026-07-24T17:55:47.478572+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "outage",
+      "database",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 292,
+    "created_at": "2026-07-24T17:55:47.478580+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "auth",
+      "needs-followup",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 293,
+    "created_at": "2026-07-24T17:55:47.478590+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage",
+      "needs-followup",
+      "outage"
+    ]
+  },
+  {
+    "id": 294,
+    "created_at": "2026-07-24T17:55:47.478599+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "data-loss",
+      "deployment"
+    ]
+  },
+  {
+    "id": 295,
+    "created_at": "2026-07-24T17:55:47.478606+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment",
+      "database",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 296,
+    "created_at": "2026-07-24T17:55:47.478614+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "database",
+      "performance-degradation",
+      "flaky"
+    ]
+  },
+  {
+    "id": 297,
+    "created_at": "2026-07-24T17:55:47.478622+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "third-party-outage",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 298,
+    "created_at": "2026-07-24T17:55:47.478630+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "data-loss",
+      "flaky",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 299,
+    "created_at": "2026-07-24T17:55:47.478637+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "duplicate"
+    ]
+  },
+  {
+    "id": 300,
+    "created_at": "2026-07-24T17:55:47.478644+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "outage",
+      "duplicate",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 301,
+    "created_at": "2026-07-24T17:55:47.478657+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 302,
+    "created_at": "2026-07-24T17:55:47.478665+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 303,
+    "created_at": "2026-07-24T17:55:47.478672+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 304,
+    "created_at": "2026-07-24T17:55:47.478679+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "flaky"
+    ]
+  },
+  {
+    "id": 305,
+    "created_at": "2026-07-24T17:55:47.478688+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "needs-followup",
+      "memory-leak",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 306,
+    "created_at": "2026-07-24T17:55:47.478696+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 307,
+    "created_at": "2026-07-24T17:55:47.478703+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "id": 308,
+    "created_at": "2026-07-24T17:55:47.478711+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "login-service",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 309,
+    "created_at": "2026-07-24T17:55:47.478721+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 310,
+    "created_at": "2026-07-24T17:55:47.478736+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 311,
+    "created_at": "2026-07-24T17:55:47.478745+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "security",
+      "postmortem-required",
+      "deployment"
+    ]
+  },
+  {
+    "id": 312,
+    "created_at": "2026-07-24T17:55:47.478753+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 313,
+    "created_at": "2026-07-24T17:55:47.478762+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 314,
+    "created_at": "2026-07-24T17:55:47.478770+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "id": 315,
+    "created_at": "2026-07-24T17:55:47.478777+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "database",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 316,
+    "created_at": "2026-07-24T17:55:47.478785+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 317,
+    "created_at": "2026-07-24T17:55:47.478793+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 318,
+    "created_at": "2026-07-24T17:55:47.478800+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 319,
+    "created_at": "2026-07-24T17:55:47.478808+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 320,
+    "created_at": "2026-07-24T17:55:47.478816+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "flaky",
+      "auth",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 321,
+    "created_at": "2026-07-24T17:55:47.478823+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 322,
+    "created_at": "2026-07-24T17:55:47.478831+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 323,
+    "created_at": "2026-07-24T17:55:47.478840+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "postmortem-required",
+      "auth",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 324,
+    "created_at": "2026-07-24T17:55:47.478848+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 325,
+    "created_at": "2026-07-24T17:55:47.478857+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "team-payments",
+      "network"
+    ]
+  },
+  {
+    "id": 326,
+    "created_at": "2026-07-24T17:55:47.478866+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "network",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 327,
+    "created_at": "2026-07-24T17:55:47.478874+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 328,
+    "created_at": "2026-07-24T17:55:47.478882+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 329,
+    "created_at": "2026-07-24T17:55:47.478889+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 330,
+    "created_at": "2026-07-24T17:55:47.478896+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "network",
+      "data-loss",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 331,
+    "created_at": "2026-07-24T17:55:47.478906+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "third-party-outage",
+      "data-loss",
+      "flaky"
+    ]
+  },
+  {
+    "id": 332,
+    "created_at": "2026-07-24T17:55:47.478917+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 333,
+    "created_at": "2026-07-24T17:55:47.478925+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 334,
+    "created_at": "2026-07-24T17:55:47.478933+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "performance-degradation",
+      "outage"
+    ]
+  },
+  {
+    "id": 335,
+    "created_at": "2026-07-24T17:55:47.478941+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 336,
+    "created_at": "2026-07-24T17:55:47.478948+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 337,
+    "created_at": "2026-07-24T17:55:47.478955+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 338,
+    "created_at": "2026-07-24T17:55:47.478962+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "performance-degradation",
+      "login-service",
+      "flaky"
+    ]
+  },
+  {
+    "id": 339,
+    "created_at": "2026-07-24T17:55:47.478970+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 340,
+    "created_at": "2026-07-24T17:55:47.478977+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 341,
+    "created_at": "2026-07-24T17:55:47.478984+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 342,
+    "created_at": "2026-07-24T17:55:47.478991+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage",
+      "oncall-escalation",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 343,
+    "created_at": "2026-07-24T17:55:47.478999+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "flaky"
+    ]
+  },
+  {
+    "id": 344,
+    "created_at": "2026-07-24T17:55:47.479015+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "security",
+      "flaky",
+      "outage"
+    ]
+  },
+  {
+    "id": 345,
+    "created_at": "2026-07-24T17:55:47.479024+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 346,
+    "created_at": "2026-07-24T17:55:47.479032+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 347,
+    "created_at": "2026-07-24T17:55:47.479040+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 348,
+    "created_at": "2026-07-24T17:55:47.479047+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments",
+      "auth"
+    ]
+  },
+  {
+    "id": 349,
+    "created_at": "2026-07-24T17:55:47.479054+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "payroll-api",
+      "network"
+    ]
+  },
+  {
+    "id": 350,
+    "created_at": "2026-07-24T17:55:47.479062+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "team-payments",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 351,
+    "created_at": "2026-07-24T17:55:47.479071+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 352,
+    "created_at": "2026-07-24T17:55:47.479078+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 353,
+    "created_at": "2026-07-24T17:55:47.479087+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 354,
+    "created_at": "2026-07-24T17:55:47.479093+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 355,
+    "created_at": "2026-07-24T17:55:47.479101+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "deployment",
+      "database"
+    ]
+  },
+  {
+    "id": 356,
+    "created_at": "2026-07-24T17:55:47.479109+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 357,
+    "created_at": "2026-07-24T17:55:47.479116+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 358,
+    "created_at": "2026-07-24T17:55:47.479123+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 359,
+    "created_at": "2026-07-24T17:55:47.479130+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "third-party-outage",
+      "auth",
+      "network"
+    ]
+  },
+  {
+    "id": 360,
+    "created_at": "2026-07-24T17:55:47.479138+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "memory-leak",
+      "security"
+    ]
+  },
+  {
+    "id": 361,
+    "created_at": "2026-07-24T17:55:47.479146+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 362,
+    "created_at": "2026-07-24T17:55:47.479153+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 363,
+    "created_at": "2026-07-24T17:55:47.479160+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "login-service",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 364,
+    "created_at": "2026-07-24T17:55:47.479168+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "database"
+    ]
+  },
+  {
+    "id": 365,
+    "created_at": "2026-07-24T17:55:47.479175+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "database",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 366,
+    "created_at": "2026-07-24T17:55:47.479183+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "network",
+      "third-party-outage",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 367,
+    "created_at": "2026-07-24T17:55:47.479196+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "memory-leak",
+      "deployment",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 368,
+    "created_at": "2026-07-24T17:55:47.479210+00:00",
+    "environment": "qa",
+    "service": "service7",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "third-party-outage",
+      "login-service",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 369,
+    "created_at": "2026-07-24T17:55:47.479225+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "login-service",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 370,
+    "created_at": "2026-07-24T17:55:47.479236+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "duplicate",
+      "outage",
+      "flaky"
+    ]
+  },
+  {
+    "id": 371,
+    "created_at": "2026-07-24T17:55:47.479248+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss",
+      "deployment",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 372,
+    "created_at": "2026-07-24T17:55:47.479256+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 373,
+    "created_at": "2026-07-24T17:55:47.479265+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "auth",
+      "database"
+    ]
+  },
+  {
+    "id": 374,
+    "created_at": "2026-07-24T17:55:47.479273+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 375,
+    "created_at": "2026-07-24T17:55:47.479280+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 376,
+    "created_at": "2026-07-24T17:55:47.479288+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 377,
+    "created_at": "2026-07-24T17:55:47.479296+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "needs-followup",
+      "postmortem-required",
+      "database"
+    ]
+  },
+  {
+    "id": 378,
+    "created_at": "2026-07-24T17:55:47.479305+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "data-loss",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 379,
+    "created_at": "2026-07-24T17:55:47.479312+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "network",
+      "memory-leak",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 380,
+    "created_at": "2026-07-24T17:55:47.479321+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 381,
+    "created_at": "2026-07-24T17:55:47.479328+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "needs-followup",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 382,
+    "created_at": "2026-07-24T17:55:47.479336+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 383,
+    "created_at": "2026-07-24T17:55:47.479344+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 384,
+    "created_at": "2026-07-24T17:55:47.479354+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 385,
+    "created_at": "2026-07-24T17:55:47.479368+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 386,
+    "created_at": "2026-07-24T17:55:47.479381+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 387,
+    "created_at": "2026-07-24T17:55:47.479428+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 388,
+    "created_at": "2026-07-24T17:55:47.479451+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "network",
+      "database"
+    ]
+  },
+  {
+    "id": 389,
+    "created_at": "2026-07-24T17:55:47.479467+00:00",
+    "environment": "qa",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 390,
+    "created_at": "2026-07-24T17:55:47.479479+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "id": 391,
+    "created_at": "2026-07-24T17:55:47.479492+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "login-service",
+      "auth"
+    ]
+  },
+  {
+    "id": 392,
+    "created_at": "2026-07-24T17:55:47.479507+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "oncall-escalation",
+      "network",
+      "auth"
+    ]
+  },
+  {
+    "id": 393,
+    "created_at": "2026-07-24T17:55:47.479521+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 394,
+    "created_at": "2026-07-24T17:55:47.479534+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "duplicate",
+      "database"
+    ]
+  },
+  {
+    "id": 395,
+    "created_at": "2026-07-24T17:55:47.479547+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 396,
+    "created_at": "2026-07-24T17:55:47.479558+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "postmortem-required",
+      "needs-followup",
+      "security"
+    ]
+  },
+  {
+    "id": 397,
+    "created_at": "2026-07-24T17:55:47.479571+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "memory-leak",
+      "network",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 398,
+    "created_at": "2026-07-24T17:55:47.479585+00:00",
+    "environment": "dev",
+    "service": "service6",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 399,
+    "created_at": "2026-07-24T17:55:47.479597+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "flaky",
+      "auth"
+    ]
+  },
+  {
+    "id": 400,
+    "created_at": "2026-07-24T17:55:47.479611+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "flaky"
+    ]
+  },
+  {
+    "id": 401,
+    "created_at": "2026-07-24T17:55:47.479625+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "oncall-escalation",
+      "team-payments",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 402,
+    "created_at": "2026-07-24T17:55:47.479639+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "postmortem-required",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 403,
+    "created_at": "2026-07-24T17:55:47.479650+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "deployment",
+      "performance-degradation",
+      "needs-followup"
+    ]
+  },
+  {
+    "id": 404,
+    "created_at": "2026-07-24T17:55:47.479663+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 405,
+    "created_at": "2026-07-24T17:55:47.479675+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "duplicate",
+      "data-loss",
+      "login-service"
+    ]
+  },
+  {
+    "id": 406,
+    "created_at": "2026-07-24T17:55:47.479688+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "team-payments",
+      "flaky"
+    ]
+  },
+  {
+    "id": 407,
+    "created_at": "2026-07-24T17:55:47.479700+00:00",
+    "environment": "qa",
+    "service": "service9",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "oncall-escalation",
+      "login-service",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 408,
+    "created_at": "2026-07-24T17:55:47.479714+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 409,
+    "created_at": "2026-07-24T17:55:47.479727+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 410,
+    "created_at": "2026-07-24T17:55:47.479739+00:00",
+    "environment": "prod",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "outage",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 411,
+    "created_at": "2026-07-24T17:55:47.479753+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "database",
+      "customer-reported",
+      "flaky"
+    ]
+  },
+  {
+    "id": 412,
+    "created_at": "2026-07-24T17:55:47.479768+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 413,
+    "created_at": "2026-07-24T17:55:47.479780+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss",
+      "needs-followup",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 414,
+    "created_at": "2026-07-24T17:55:47.479795+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "network",
+      "needs-followup",
+      "outage"
+    ]
+  },
+  {
+    "id": 415,
+    "created_at": "2026-07-24T17:55:47.479810+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "performance-degradation",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 416,
+    "created_at": "2026-07-24T17:55:47.479823+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "outage",
+      "data-loss",
+      "flaky"
+    ]
+  },
+  {
+    "id": 417,
+    "created_at": "2026-07-24T17:55:47.479838+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Error in application",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "network",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 418,
+    "created_at": "2026-07-24T17:55:47.479852+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 419,
+    "created_at": "2026-07-24T17:55:47.479865+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "security",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 420,
+    "created_at": "2026-07-24T17:55:47.479878+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 421,
+    "created_at": "2026-07-24T17:55:47.479890+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation",
+      "team-payments",
+      "security"
+    ]
+  },
+  {
+    "id": 422,
+    "created_at": "2026-07-24T17:55:47.479903+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "network",
+      "auth",
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 423,
+    "created_at": "2026-07-24T17:55:47.479917+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 424,
+    "created_at": "2026-07-24T17:55:47.479928+00:00",
+    "environment": "dev",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 425,
+    "created_at": "2026-07-24T17:55:47.479940+00:00",
+    "environment": "stage",
+    "service": "service5",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "payroll-api",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 426,
+    "created_at": "2026-07-24T17:55:47.479954+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "team-payments",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 427,
+    "created_at": "2026-07-24T17:55:47.479967+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "data-loss",
+      "oncall-escalation"
+    ]
+  },
+  {
+    "id": 428,
+    "created_at": "2026-07-24T17:55:47.479979+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "outage",
+      "third-party-outage",
+      "database"
+    ]
+  },
+  {
+    "id": 429,
+    "created_at": "2026-07-24T17:55:47.479995+00:00",
+    "environment": "prod",
+    "service": "service5",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 430,
+    "created_at": "2026-07-24T17:55:47.480014+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "auth",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 431,
+    "created_at": "2026-07-24T17:55:47.480031+00:00",
+    "environment": "qa",
+    "service": "service5",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 432,
+    "created_at": "2026-07-24T17:55:47.480045+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "security",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 433,
+    "created_at": "2026-07-24T17:55:47.480059+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 434,
+    "created_at": "2026-07-24T17:55:47.480071+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "network",
+      "third-party-outage",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 435,
+    "created_at": "2026-07-24T17:55:47.480085+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "auth",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 436,
+    "created_at": "2026-07-24T17:55:47.480098+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "data-loss",
+      "payroll-api",
+      "auth"
+    ]
+  },
+  {
+    "id": 437,
+    "created_at": "2026-07-24T17:55:47.480112+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "flaky",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 438,
+    "created_at": "2026-07-24T17:55:47.480125+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 439,
+    "created_at": "2026-07-24T17:55:47.480135+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 440,
+    "created_at": "2026-07-24T17:55:47.480148+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "auth",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 441,
+    "created_at": "2026-07-24T17:55:47.480159+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "flaky",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 442,
+    "created_at": "2026-07-24T17:55:47.480172+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 443,
+    "created_at": "2026-07-24T17:55:47.480184+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 444,
+    "created_at": "2026-07-24T17:55:47.480196+00:00",
+    "environment": "stage",
+    "service": "service1",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 445,
+    "created_at": "2026-07-24T17:55:47.480206+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "deployment",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 446,
+    "created_at": "2026-07-24T17:55:47.480219+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Patched the application",
+    "tags": []
+  },
+  {
+    "id": 447,
+    "created_at": "2026-07-24T17:55:47.480232+00:00",
+    "environment": "stage",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 448,
+    "created_at": "2026-07-24T17:55:47.480245+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 449,
+    "created_at": "2026-07-24T17:55:47.480268+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "critical",
+    "title": "Bug found in module",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "payroll-api",
+      "postmortem-required",
+      "outage"
+    ]
+  },
+  {
+    "id": 450,
+    "created_at": "2026-07-24T17:55:47.480282+00:00",
+    "environment": "qa",
+    "service": "service1",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "third-party-outage",
+      "memory-leak",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 451,
+    "created_at": "2026-07-24T17:55:47.480290+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "duplicate",
+      "network"
+    ]
+  },
+  {
+    "id": 452,
+    "created_at": "2026-07-24T17:55:47.480298+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "deployment",
+      "oncall-escalation",
+      "network"
+    ]
+  },
+  {
+    "id": 453,
+    "created_at": "2026-07-24T17:55:47.480306+00:00",
+    "environment": "dev",
+    "service": "service3",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "security"
+    ]
+  },
+  {
+    "id": 454,
+    "created_at": "2026-07-24T17:55:47.480315+00:00",
+    "environment": "stage",
+    "service": "service3",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 455,
+    "created_at": "2026-07-24T17:55:47.480323+00:00",
+    "environment": "prod",
+    "service": "service3",
+    "severity": "low",
+    "title": "Error in application",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 456,
+    "created_at": "2026-07-24T17:55:47.480330+00:00",
+    "environment": "prod",
+    "service": "service10",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "security",
+      "database",
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 457,
+    "created_at": "2026-07-24T17:55:47.480341+00:00",
+    "environment": "prod",
+    "service": "service8",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 458,
+    "created_at": "2026-07-24T17:55:47.480349+00:00",
+    "environment": "stage",
+    "service": "service6",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 459,
+    "created_at": "2026-07-24T17:55:47.480357+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 460,
+    "created_at": "2026-07-24T17:55:47.480365+00:00",
+    "environment": "dev",
+    "service": "service1",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 461,
+    "created_at": "2026-07-24T17:55:47.480372+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 462,
+    "created_at": "2026-07-24T17:55:47.480380+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "postmortem-required",
+      "duplicate"
+    ]
+  },
+  {
+    "id": 463,
+    "created_at": "2026-07-24T17:55:47.480387+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "network",
+      "team-payments",
+      "database"
+    ]
+  },
+  {
+    "id": 464,
+    "created_at": "2026-07-24T17:55:47.480395+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "outage",
+      "security",
+      "network"
+    ]
+  },
+  {
+    "id": 465,
+    "created_at": "2026-07-24T17:55:47.480404+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "security",
+      "duplicate",
+      "deployment"
+    ]
+  },
+  {
+    "id": 466,
+    "created_at": "2026-07-24T17:55:47.480412+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "Bug causes incorrect data to be saved.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "deployment",
+      "network"
+    ]
+  },
+  {
+    "id": 467,
+    "created_at": "2026-07-24T17:55:47.480423+00:00",
+    "environment": "qa",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "payroll-api"
+    ]
+  },
+  {
+    "id": 468,
+    "created_at": "2026-07-24T17:55:47.480431+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "medium",
+    "title": "Performance degradation",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 469,
+    "created_at": "2026-07-24T17:55:47.480440+00:00",
+    "environment": "prod",
+    "service": "service1",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "postmortem-required"
+    ]
+  },
+  {
+    "id": 470,
+    "created_at": "2026-07-24T17:55:47.480448+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "customer-reported",
+      "auth",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 471,
+    "created_at": "2026-07-24T17:55:47.480456+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "critical",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "flaky",
+      "login-service",
+      "data-loss"
+    ]
+  },
+  {
+    "id": 472,
+    "created_at": "2026-07-24T17:55:47.480465+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "customer-reported",
+      "performance-degradation",
+      "outage"
+    ]
+  },
+  {
+    "id": 473,
+    "created_at": "2026-07-24T17:55:47.480473+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "id": 474,
+    "created_at": "2026-07-24T17:55:47.480482+00:00",
+    "environment": "stage",
+    "service": "service2",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "team-payments",
+      "performance-degradation",
+      "flaky"
+    ]
+  },
+  {
+    "id": 475,
+    "created_at": "2026-07-24T17:55:47.480491+00:00",
+    "environment": "dev",
+    "service": "service9",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 476,
+    "created_at": "2026-07-24T17:55:47.480498+00:00",
+    "environment": "dev",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "id": 477,
+    "created_at": "2026-07-24T17:55:47.480505+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "low",
+    "title": "Bug found in module",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "team-payments"
+    ]
+  },
+  {
+    "id": 478,
+    "created_at": "2026-07-24T17:55:47.480513+00:00",
+    "environment": "prod",
+    "service": "service4",
+    "severity": "high",
+    "title": "Issue with service",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "outage",
+      "team-payments",
+      "network"
+    ]
+  },
+  {
+    "id": 479,
+    "created_at": "2026-07-24T17:55:47.480522+00:00",
+    "environment": "dev",
+    "service": "service5",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "oncall-escalation",
+      "team-payments"
+    ]
+  },
+  {
+    "id": 480,
+    "created_at": "2026-07-24T17:55:47.480530+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "id": 481,
+    "created_at": "2026-07-24T17:55:47.480538+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "third-party-outage",
+      "auth"
+    ]
+  },
+  {
+    "id": 482,
+    "created_at": "2026-07-24T17:55:47.480545+00:00",
+    "environment": "stage",
+    "service": "service1",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 483,
+    "created_at": "2026-07-24T17:55:47.480552+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "high",
+    "title": "Performance degradation",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "memory-leak",
+      "outage"
+    ]
+  },
+  {
+    "id": 484,
+    "created_at": "2026-07-24T17:55:47.480560+00:00",
+    "environment": "qa",
+    "service": "service3",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Application throws an unhandled exception.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "memory-leak",
+      "security",
+      "login-service"
+    ]
+  },
+  {
+    "id": 485,
+    "created_at": "2026-07-24T17:55:47.480568+00:00",
+    "environment": "qa",
+    "service": "service6",
+    "severity": "high",
+    "title": "Bug found in module",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "team-payments",
+      "database",
+      "deployment"
+    ]
+  },
+  {
+    "id": 486,
+    "created_at": "2026-07-24T17:55:47.480577+00:00",
+    "environment": "stage",
+    "service": "service8",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  },
+  {
+    "id": 487,
+    "created_at": "2026-07-24T17:55:47.480585+00:00",
+    "environment": "stage",
+    "service": "service7",
+    "severity": "low",
+    "title": "Performance degradation",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "database",
+      "customer-reported"
+    ]
+  },
+  {
+    "id": 488,
+    "created_at": "2026-07-24T17:55:47.480595+00:00",
+    "environment": "stage",
+    "service": "service9",
+    "severity": "critical",
+    "title": "Performance degradation",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "outage"
+    ]
+  },
+  {
+    "id": 489,
+    "created_at": "2026-07-24T17:55:47.480603+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "medium",
+    "title": "Unexpected behavior observed",
+    "description": "Feature behaves inconsistently across runs.",
+    "resolution_summary": "Restarted the service",
+    "tags": []
+  },
+  {
+    "id": 490,
+    "created_at": "2026-07-24T17:55:47.480610+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "Error logs show repeated stack traces.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "memory-leak",
+      "third-party-outage",
+      "database"
+    ]
+  },
+  {
+    "id": 491,
+    "created_at": "2026-07-24T17:55:47.480621+00:00",
+    "environment": "prod",
+    "service": "service6",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Restarted the service",
+    "tags": [
+      "data-loss"
+    ]
+  },
+  {
+    "id": 492,
+    "created_at": "2026-07-24T17:55:47.480629+00:00",
+    "environment": "dev",
+    "service": "service10",
+    "severity": "medium",
+    "title": "Bug found in module",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Patched the application",
+    "tags": [
+      "needs-followup",
+      "flaky",
+      "outage"
+    ]
+  },
+  {
+    "id": 493,
+    "created_at": "2026-07-24T17:55:47.480638+00:00",
+    "environment": "dev",
+    "service": "service7",
+    "severity": "low",
+    "title": "Unexpected behavior observed",
+    "description": "Service is unresponsive to requests.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": []
+  },
+  {
+    "id": 494,
+    "created_at": "2026-07-24T17:55:47.480651+00:00",
+    "environment": "dev",
+    "service": "service2",
+    "severity": "high",
+    "title": "Unexpected behavior observed",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Updated the configuration",
+    "tags": [
+      "memory-leak",
+      "performance-degradation"
+    ]
+  },
+  {
+    "id": 495,
+    "created_at": "2026-07-24T17:55:47.480665+00:00",
+    "environment": "prod",
+    "service": "service7",
+    "severity": "critical",
+    "title": "Issue with service",
+    "description": "System slows down under moderate load.",
+    "resolution_summary": "Fixed the bug",
+    "tags": [
+      "third-party-outage"
+    ]
+  },
+  {
+    "id": 496,
+    "created_at": "2026-07-24T17:55:47.480678+00:00",
+    "environment": "prod",
+    "service": "service9",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Module crashes when processing input.",
+    "resolution_summary": "Updated the configuration",
+    "tags": []
+  },
+  {
+    "id": 497,
+    "created_at": "2026-07-24T17:55:47.480692+00:00",
+    "environment": "qa",
+    "service": "service2",
+    "severity": "low",
+    "title": "Issue with service",
+    "description": "Unexpected output returned for valid input.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "team-payments",
+      "oncall-escalation",
+      "memory-leak"
+    ]
+  },
+  {
+    "id": 498,
+    "created_at": "2026-07-24T17:55:47.480704+00:00",
+    "environment": "stage",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Response times have increased significantly.",
+    "resolution_summary": "Escalated to higher support",
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "id": 499,
+    "created_at": "2026-07-24T17:55:47.480717+00:00",
+    "environment": "qa",
+    "service": "service4",
+    "severity": "high",
+    "title": "Error in application",
+    "description": "Users unable to connect to the service.",
+    "resolution_summary": "Fixed the bug",
+    "tags": []
+  }
+]
